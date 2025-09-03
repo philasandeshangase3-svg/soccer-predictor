@@ -1,0 +1,120 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f6fa;
+  color: #2c3e50;
+}
+
+header {
+  text-align: center;
+  background: #34495e;
+  color: #fff;
+  padding: 15px;
+}
+
+.section {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Country & League Dropdowns */
+.selectors-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+#countrySelect,
+#leagueSelect {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+  background: #fff;
+  width: 45%;
+  text-align: center;
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="gray" height="20" width="20" xmlns="http://www.w3.org/2000/svg"><polygon points="0,0 20,0 10,10"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+}
+
+#countrySelect option,
+#leagueSelect option {
+  text-align: center;
+  font-size: 15px;
+  padding: 6px;
+}
+
+/* Fixture List */
+#fixtureList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.fixture-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+  cursor: pointer;
+  background: #fff;
+  transition: background 0.3s;
+}
+
+.fixture-item:hover {
+  background: #f0f0f0;
+}
+
+.fixture-item img {
+  width: 22px;
+  height: 22px;
+}
+
+/* Prediction Colors */
+.prediction {
+  padding: 6px;
+  margin: 4px 0;
+  border-radius: 10px;
+}
+
+.prediction.high {
+  background: #d4edda; /* light green */
+  color: #155724;
+}
+
+.prediction.medium {
+  background: #fff3cd; /* light yellow */
+  color: #856404;
+}
+
+.prediction.low {
+  background: #e2e3e5; /* light gray */
+  color: #383d41;
+}
+
+/* Refresh Button */
+#refreshTopBtn {
+  margin-bottom: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 12px;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#refreshTopBtn:hover {
+  background: #2980b9;
+}
